@@ -1,4 +1,4 @@
-generated_at: '2026-12-03T05:48:52.493486Z'
+generated_at: '2026-12-04T06:30:23.626363Z'
 sections:
 - name: Bio-Formats packages
   packages:
@@ -20,9 +20,9 @@ sections:
         life sciences image file formats. It is developed by the  Open Microscopy
         Environment. Bio-Formats is released under the  GNU General Public License
         (GPL); commercial licenses are available from  Glencoe Software. '
-      open_issues: 171
+      open_issues: 172
       size: 281530
-      stargazers_count: 436
+      stargazers_count: 437
       topics:
       - bio-formats
       - format-converter
@@ -34,7 +34,7 @@ sections:
       - metadata
       - whole-slide-imaging
       - wsi
-      updated_at: '2026-11-19T18:41:13Z'
+      updated_at: '2026-12-03T09:38:28Z'
     user: ome
   - last_commit:
       author: sbesson
@@ -76,7 +76,7 @@ sections:
       created_at: '2020-11-17T14:55:39Z'
       description: Next-generation file format (NGFF) specifications for storing bioimaging
         data in the cloud.
-      open_issues: 120
+      open_issues: 119
       size: 16823
       stargazers_count: 183
       topics:
@@ -135,22 +135,22 @@ sections:
     user: ome
   - last_commit:
       author: jo-mueller
-      date: '2026-11-30'
-      sha: 642405192a59e7564919b1b96c9858005f2c3e59
+      date: '2026-12-03'
+      sha: 68e69f28ef15549ac7a1a8d660c5af536f86edc1
       status: FAILURE
-      url: https://github.com/ome-zarr-py/ome-zarr-py/commit/642405192a59e7564919b1b96c9858005f2c3e59
+      url: https://github.com/ome-zarr-py/ome-zarr-py/commit/68e69f28ef15549ac7a1a8d660c5af536f86edc1
     last_release:
-      date: '2026-10-07'
-      tag_name: v0.21.0
-      url: https://github.com/ome-zarr-py/ome-zarr-py/releases/tag/v0.21.0
+      date: '2026-12-03'
+      tag_name: v0.22.0
+      url: https://github.com/ome-zarr-py/ome-zarr-py/releases/tag/v0.22.0
     name: ome-zarr-py
     repo: ome/ome-zarr-py
     repo_info:
       created_at: '2020-05-06T09:40:59Z'
       description: Implementation of next-generation file format (NGFF) specifications
         for storing bioimaging data in the cloud.
-      open_issues: 87
-      size: 2566
+      open_issues: 86
+      size: 2575
       stargazers_count: 263
       topics:
       - ngff
@@ -191,7 +191,7 @@ sections:
     repo_info:
       created_at: '2024-03-12T15:38:57Z'
       description: OMERO Zarr Pixel Buffer Implementation
-      open_issues: 7
+      open_issues: 8
       size: 554
       stargazers_count: 2
       topics: []
@@ -290,10 +290,10 @@ sections:
     user: ome
   - last_commit:
       author: thewtex
-      date: '2026-12-02'
-      sha: 6721637055e61899ba7dc254550073b0da6b5f88
+      date: '2026-12-03'
+      sha: aca5c04509f2e0c7729a62468b96103934652fb1
       status: SUCCESS
-      url: https://github.com/fideus-labs/ngff-zarr/commit/6721637055e61899ba7dc254550073b0da6b5f88
+      url: https://github.com/fideus-labs/ngff-zarr/commit/aca5c04509f2e0c7729a62468b96103934652fb1
     last_release:
       date: '2026-11-13'
       tag_name: ts-v0.42.0
@@ -304,8 +304,8 @@ sections:
       created_at: '2022-09-27T00:37:16Z'
       description: A lean and kind Open Microscopy Environment (OME) Next Generation
         File Format (NGFF) Zarr implementation.
-      open_issues: 29
-      size: 18903
+      open_issues: 27
+      size: 18947
       stargazers_count: 75
       topics:
       - dask
@@ -335,11 +335,11 @@ sections:
         workflows.
       open_issues: 12
       size: 199549
-      stargazers_count: 53
+      stargazers_count: 54
       topics:
       - ome-ngff
       - ome-zarr
-      updated_at: '2026-11-12T15:42:26Z'
+      updated_at: '2026-12-03T08:36:39Z'
     user: BioVisionCenter
   - last_commit:
       author: clbarnes
@@ -977,17 +977,17 @@ sections:
     user: ome
   - last_commit:
       author: github-actions[bot]
-      date: '2026-12-02'
-      sha: 0464b12b26344f376bdbf6f4fc0d5f53cac210cc
+      date: '2026-12-03'
+      sha: be71c4bc433e2c6580456778243d4b8ea7c52520
       status: null
-      url: https://github.com/ome/status/commit/0464b12b26344f376bdbf6f4fc0d5f53cac210cc
+      url: https://github.com/ome/status/commit/be71c4bc433e2c6580456778243d4b8ea7c52520
     name: status
     repo: ome/status
     repo_info:
       created_at: '2019-08-22T12:20:48Z'
       description: Status dashboard for the OME project
       open_issues: 8
-      size: 548
+      size: 558
       stargazers_count: 1
       topics:
       - dashboard
