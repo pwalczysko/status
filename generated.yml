@@ -1,4 +1,4 @@
-generated_at: '2026-12-25T12:46:18.847371Z'
+generated_at: '2026-12-26T12:02:44.796259Z'
 sections:
 - name: Bio-Formats packages
   packages:
@@ -985,17 +985,17 @@ sections:
     user: ome
   - last_commit:
       author: github-actions[bot]
-      date: '2026-12-24'
-      sha: 814ffc5bbce56954d72e70aad549dccf5883298d
+      date: '2026-12-25'
+      sha: abe9e7b6c3d300f367b24e09fc147232b03570bf
       status: null
-      url: https://github.com/ome/status/commit/814ffc5bbce56954d72e70aad549dccf5883298d
+      url: https://github.com/ome/status/commit/abe9e7b6c3d300f367b24e09fc147232b03570bf
     name: status
     repo: ome/status
     repo_info:
       created_at: '2019-08-22T12:20:48Z'
       description: Status dashboard for the OME project
       open_issues: 8
-      size: 591
+      size: 592
       stargazers_count: 1
       topics:
       - dashboard
